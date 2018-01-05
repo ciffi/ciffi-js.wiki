@@ -3,3 +3,19 @@
 [Getting started](Getting-started)
 
 * [Installation](Installation)
+
+* [Setup new project](Setup-new-project)
+
+* [Development](Development)
+
+* [Build](Build)
+
+[Project structure](Project-structure)
+
+* [Configurations](Configurations)
+
+* [Styles](Styles)
+
+* [Scripts](Scripts)
+
+* * [environment variable](environment variable)
