@@ -1,1 +1,1 @@
-[What is CIFFI-JS](what-is-ciffi-js)
+[What is CIFFI-JS](What-is-CIFFI-JS)
