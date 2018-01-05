@@ -18,4 +18,4 @@
 
 * [Scripts](Scripts)
 
-* * [environment variable](environment variable)
+* [environment variables](environment variables)
